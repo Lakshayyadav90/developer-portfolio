@@ -9,7 +9,7 @@
 | Repository | Description | Tech Stack | Status |
 |------------|-------------|------------|--------|
 | [cse103-lab-LAB3](https://github.com/Lakshayyadav90/cse103-lab-LAB3) | CSE103 lab — Git, APIs, Shell scripting | Git, Python, Bash | Active |
-| [developer-portfolio](https://github.com/Lakshayyadav90/developer-portfolio) | Portfolio index | Markdown | Active |
+| [developer-portfolio](https://github.com/Lakshayyadav90/developer-portfolio) | This portfolio index | Markdown | Active |
 
 ---
 
@@ -23,8 +23,8 @@
 
 ## Learning Roadmap
 
-My goal is to improve my programming, problem-solving and development skills throughout my B.Tech journey.
+See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my learning plan.
 
 ## Progress Tracker
 
-I am exploring coding platforms and working on programming exercises to improve my skills.
+See [PROGRESS.md](./PROGRESS.md) for coding platform progress.
